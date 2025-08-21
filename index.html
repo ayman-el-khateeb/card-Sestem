@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/style.css" />
+    <title>CURDS</title>
+  </head>
+  <body>
+    <div class="card">
+      <!-- head -->
+      <div class="head">
+        <h2>CARD Sestem</h2>
+        <p>Product registration</p>
+      </div>
+
+      <!-- input -->
+
+      <div class="inputs">
+        <input type="text" id="title" placeholder="title" />
+        <div class="price">
+          <input
+            onclick="getTotal()"
+            onkeyup="getTotal()"
+            type="number"
+            id="price"
+            placeholder="price"
+          />
+          <input
+            onclick="getTotal()"
+            onkeyup="getTotal()"
+            type="number"
+            id="taxes"
+            placeholder="taxes"
+          />
+          <input
+            onclick="getTotal()"
+            onkeyup="getTotal()"
+            type="number"
+            id="ads"
+            placeholder="ads"
+          />
+          <input
+            onclick="getTotal()"
+            onkeyup="getTotal()"
+            type="number"
+            id="discount"
+            placeholder="discount"
+          />
+          <small id="total"></small>
+        </div>
+        <input type="number" id="count" placeholder="count" />
+        <input type="text" id="category" placeholder="category" />
+        <button id="submit">Creat</button>
+        <div id="wrong"></div>
+        <button id="go"><a href="table.html">Go to storage</a></button>
+      </div>
+    </div>
+    <script src="js/main.js"></script>
+  </body>
+</html>

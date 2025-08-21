@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <title>CURDS - storage</title>
+  </head>
+  <body>
+    <!-- outputs -->
+    <div class="outputs">
+      <div class="serchBlock">
+        <div class="absolute">
+          <div class="back">
+            <a onclick="createItem()" id="createLink"
+              ><i class="fa-solid fa-arrow-left"></i>Create</a
+            >
+          </div>
+          <input
+            onkeyup="serchData(this.value)"
+            type="text"
+            id="serach"
+            placeholder="search"
+          />
+          <div class="btnSearch">
+            <button onclick="getSearchBy(this.id)" id="searchTitle">
+              Search by Title
+            </button>
+            <button onclick="getSearchBy(this.id)" id="searchCategory">
+              Search by Category
+            </button>
+          </div>
+          <div class="delet-item">
+            <div id="deletAll"></div>
+            <div id="askDelet"></div>
+          </div>
+        </div>
+      </div>
+
+      <table>
+        <tr id="show">
+          <th>id</th>
+          <th>Title</th>
+          <th>Price</th>
+          <th>Taxes</th>
+          <th>Ads</th>
+          <th>Discount</th>
+          <th>Total</th>
+          <th>Category</th>
+          <th>Update</th>
+          <th>Delete</th>
+        </tr>
+
+        <tbody id="tbody"></tbody>
+      </table>
+    </div>
+    <script src="js/main.js"></script>
+  </body>
+</html>
